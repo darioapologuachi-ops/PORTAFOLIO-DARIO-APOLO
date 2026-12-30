@@ -779,29 +779,19 @@ window.PORTFOLIO_PROJECTS = [
     "type": "Regeneración urbana",
     "role": "Participación en estudios de regeneración urbana",
     "lead": "El ancho de la calle.",
-    "summary": "Las secciones comparan el espacio de los vehículos con el que queda para caminar y plantar árboles junto a las viviendas.",
-    "approach": "La implantación permite ubicar los distintos perfiles en el barrio y relacionar la calle con las áreas de recreación.",
-    "deliverables": "Perfil vial B–B · Perfil vial D–D · Trazado del sector",
+    "summary": "La calzada de seis metros deja espacio a ambos lados para aceras y franjas de arbolado. La vista a nivel de calle explora la relación entre las fachadas, los peatones y el tránsito.",
+    "approach": "El arbolado acompaña la caminata entre las entradas de las viviendas.",
+    "deliverables": "Abdalá Bucaram · Perspectiva conceptual del corredor arbolado",
     "gallery": [
       {
-        "src": "assets/portfolio/abdala-bucaram-1.webp",
-        "thumb": "assets/portfolio/abdala-bucaram-1-small.webp",
-        "caption": "Perfil vial B–B"
-      },
-      {
-        "src": "assets/portfolio/abdala-bucaram-2.webp",
-        "thumb": "assets/portfolio/abdala-bucaram-2-small.webp",
-        "caption": "Perfil vial D–D"
-      },
-      {
-        "src": "assets/portfolio/abdala-bucaram-3.webp",
-        "thumb": "assets/portfolio/abdala-bucaram-3-small.webp",
-        "caption": "Trazado del sector"
+        "src": "assets/portfolio/abdala-bucaram-perspectiva.webp",
+        "thumb": "assets/portfolio/abdala-bucaram-perspectiva-small.webp",
+        "caption": "Abdalá Bucaram · Perspectiva conceptual del corredor arbolado · Render con IA"
       }
     ],
-    "status": "Estudio vial",
+    "status": "Visualización conceptual",
     "year": "Archivo profesional",
-    "source": "Expediente Abdalá Bucaram · Secciones e implantación del equipo de proyecto.",
+    "source": "Abdalá Bucaram · Render conceptual elaborado con IA a partir de la documentación del proyecto. Materiales, vegetación e iluminación interpretativos.",
     "location": "Machala, Ecuador",
     "num": "23"
   },
@@ -901,29 +891,19 @@ window.PORTFOLIO_PROJECTS = [
     "type": "Documentación residencial",
     "role": "Diseño de vivienda y documentación arquitectónica",
     "lead": "Dos plantas y una escalera exterior.",
-    "summary": "La escalera junto a la fachada permite acceder a la planta alta desde el exterior. La cubierta de dos aguas reúne ambos niveles.",
-    "approach": "En las plantas, los dormitorios se disponen en los extremos. El espacio central distribuye el acceso a las habitaciones y los baños.",
-    "deliverables": "Elevación frontal · Planta baja · Planta alta",
+    "summary": "La escalera exterior conduce a una galería corrida en el segundo nivel. La repetición de puertas y ventanas da ritmo a la fachada bajo una cubierta de poca pendiente.",
+    "approach": "La luz cálida distingue los accesos al caer la tarde.",
+    "deliverables": "Casa Macas · Vista conceptual de la fachada",
     "gallery": [
       {
-        "src": "assets/portfolio/casa-macas-1.webp",
-        "thumb": "assets/portfolio/casa-macas-1-small.webp",
-        "caption": "Elevación frontal"
-      },
-      {
-        "src": "assets/portfolio/casa-macas-2.webp",
-        "thumb": "assets/portfolio/casa-macas-2-small.webp",
-        "caption": "Planta baja"
-      },
-      {
-        "src": "assets/portfolio/casa-macas-3.webp",
-        "thumb": "assets/portfolio/casa-macas-3-small.webp",
-        "caption": "Planta alta"
+        "src": "assets/portfolio/casa-macas-perspectiva.webp",
+        "thumb": "assets/portfolio/casa-macas-perspectiva-small.webp",
+        "caption": "Casa Macas · Vista conceptual de la fachada · Render con IA"
       }
     ],
-    "status": "Proyecto residencial",
+    "status": "Visualización conceptual",
     "year": "Archivo profesional",
-    "source": "Residencia Macas · Detalles de las láminas de arquitectura y fachadas.",
+    "source": "Casa Macas · Render conceptual elaborado con IA a partir de la documentación del proyecto. Materiales, vegetación e iluminación interpretativos.",
     "location": "Práctica independiente",
     "num": "27"
   },
