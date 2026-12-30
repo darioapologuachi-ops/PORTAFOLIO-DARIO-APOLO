@@ -199,12 +199,12 @@ window.PORTFOLIO_PROJECTS = [
     "category": "urbanismo",
     "type": "Movilidad y paisaje",
     "year": "Archivo profesional",
-    "status": "Propuesta de intersección",
+    "status": "Intersección y corredor urbano",
     "role": "Diseño urbano, paisajismo y visualización",
     "lead": "Diseñar también el borde de la vía.",
     "summary": "Una propuesta que comunica la relación entre cruces, circulación, vegetación y espera peatonal.",
     "approach": "El tratamiento de la parada y de las isletas desarrolla la experiencia peatonal dentro del conjunto vial.",
-    "deliverables": "Vistas generales, parada de transporte y tratamiento paisajístico.",
+    "deliverables": "Intersección, paradas, cruces, estacionamientos y tratamiento del eje vial.",
     "source": "Serie Av. 25 de Junio del portafolio profesional. Renders originales y con posproducción digital.",
     "gallery": [
       {
@@ -221,33 +221,58 @@ window.PORTFOLIO_PROJECTS = [
         "src": "assets/portfolio/junio-paisaje.webp",
         "thumb": "assets/portfolio/junio-paisaje-small.webp",
         "caption": "Isleta y vegetación · Render original del archivo."
+      },
+      {
+        "src": "assets/portfolio/junio-eje-1.webp",
+        "thumb": "assets/portfolio/junio-eje-1-small.webp",
+        "caption": "Cruce y continuidad de la acera."
+      },
+      {
+        "src": "assets/portfolio/junio-eje-2.webp",
+        "thumb": "assets/portfolio/junio-eje-2-small.webp",
+        "caption": "Transporte público y vegetación en el eje vial."
+      },
+      {
+        "src": "assets/portfolio/junio-eje-3.webp",
+        "thumb": "assets/portfolio/junio-eje-3-small.webp",
+        "caption": "Acceso y espacios de estacionamiento."
       }
     ]
   },
   {
     "id": "liliam-maria",
     "num": "08",
-    "title": "Liliam María",
+    "title": "Parque Liliam María",
     "category": "paisaje",
     "type": "Deporte y recreación",
     "year": "Archivo profesional",
-    "status": "Propuesta y referencia BIM",
+    "status": "Propuesta de parque",
     "role": "Diseño arquitectónico y documentación",
-    "lead": "Jugar. Encontrarse. Permanecer.",
-    "summary": "Una cancha central y áreas recreativas aprovechan la forma del predio. Las pérgolas y la vegetación acompañan los espacios de estancia.",
-    "approach": "La vista aérea explica el programa del parque. La axonometría IFC permite reconocer componentes de la pérgola como referencia de especialidad del expediente.",
-    "deliverables": "Documentación arquitectónica. Referencia visual de modelo IFC de especialidad.",
-    "source": "Vista PARQUE LILIAN MARIA 1_1 Photo, publicada en Workana y posproducida digitalmente. Diseño arquitectónico acreditado en ARQ-02. El IFC estructural se muestra como referencia del expediente; no se atribuye su autoría estructural a Darío.",
+    "lead": "Un paseo junto a la cancha.",
+    "summary": "La cancha ocupa el centro del parque. En el perímetro, un paseo arbolado conecta las entradas y ofrece lugares desde donde seguir el juego.",
+    "approach": "Las jardineras marcan los bordes del recorrido y dejan espacio para detenerse y estacionar bicicletas.",
+    "deliverables": "Diseño arquitectónico y documentación del parque.",
+    "source": "Archivo de proyecto · Liliam María. Diseño arquitectónico acreditado en ARQ-02.",
     "gallery": [
       {
-        "src": "assets/portfolio/liliam-aerea.webp",
-        "thumb": "assets/portfolio/liliam-aerea-small.webp",
-        "caption": "Vista aérea de propuesta · Render publicado en Workana con posproducción digital."
+        "src": "assets/portfolio/liliam-parque-1.webp",
+        "thumb": "assets/portfolio/liliam-parque-1-small.webp",
+        "caption": "Paseo entre jardineras"
       },
       {
-        "src": "assets/portfolio/liliam-bim.webp",
-        "thumb": "assets/portfolio/liliam-bim-small.webp",
-        "caption": "Pérgola · Axonometría del IFC de especialidad del expediente; autoría estructural no atribuida a Darío."
+        "src": "assets/portfolio/liliam-parque-2.webp",
+        "thumb": "assets/portfolio/liliam-parque-2-small.webp",
+        "caption": "Bicicletas y acceso peatonal"
+      },
+      {
+        "src": "assets/portfolio/liliam-parque-3.webp",
+        "thumb": "assets/portfolio/liliam-parque-3-small.webp",
+        "caption": "Descanso bajo los árboles"
+      },
+      {
+        "src": "assets/portfolio/liliam-parque-4.webp",
+        "thumb": "assets/portfolio/liliam-parque-4-small.webp",
+        "caption": "Vista aérea de la cancha"
       }
     ]
   },
@@ -492,39 +517,6 @@ window.PORTFOLIO_PROJECTS = [
     "location": "Machala, Ecuador"
   },
   {
-    "id": "la-iberia",
-    "title": "La Iberia",
-    "category": "urbanismo",
-    "type": "Regeneración urbana",
-    "status": "Propuesta · 13.269,61 m²",
-    "year": "2024",
-    "role": "Memoria arquitectónica de regeneración urbana",
-    "lead": "Cruzar la vía y llegar a pie.",
-    "summary": "El proyecto para el sitio La Iberia, en la parroquia El Cambio, combina las aceras y los cruces con zonas de descanso a lo largo del eje vial.",
-    "approach": "El cambio de pavimento delimita el cruce. Las isletas y la vegetación acompañan el paso desde la parada hacia la acera del barrio.",
-    "deliverables": "Documenté los bordes de la calzada, las áreas verdes y la relación entre circulación peatonal, señalización y mobiliario.",
-    "source": "GAD Municipal de Machala. Memoria de regeneración urbana del 16 de octubre de 2024. La superficie corresponde al componente urbano.",
-    "gallery": [
-      {
-        "src": "assets/portfolio/la-iberia-1.webp",
-        "thumb": "assets/portfolio/la-iberia-1-small.webp",
-        "caption": "Cruce y continuidad de la acera."
-      },
-      {
-        "src": "assets/portfolio/la-iberia-2.webp",
-        "thumb": "assets/portfolio/la-iberia-2-small.webp",
-        "caption": "Transporte público y vegetación en el eje vial."
-      },
-      {
-        "src": "assets/portfolio/la-iberia-3.webp",
-        "thumb": "assets/portfolio/la-iberia-3-small.webp",
-        "caption": "Acceso y espacios de estacionamiento."
-      }
-    ],
-    "num": "16",
-    "location": "Machala, Ecuador"
-  },
-  {
     "id": "barrio-venezuela",
     "title": "Barrio Venezuela",
     "category": "urbanismo",
@@ -554,7 +546,7 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "Alineación de árboles a lo largo de la calzada."
       }
     ],
-    "num": "17",
+    "num": "16",
     "location": "Machala, Ecuador"
   },
   {
@@ -592,73 +584,7 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "Estudio de iluminación sobre el frente lateral."
       }
     ],
-    "num": "18",
-    "location": "Práctica independiente"
-  },
-  {
-    "id": "casas-en-serie",
-    "title": "Casas en serie",
-    "category": "vivienda",
-    "type": "Vivienda agrupada",
-    "status": "Estudio residencial",
-    "year": "Dos plantas",
-    "role": "Modelado 3D y visualización residencial",
-    "lead": "Un mismo módulo, distintos accesos.",
-    "summary": "Las viviendas comparten altura y una línea de fachada. Los retranqueos de las puertas y los cambios de material distinguen cada acceso desde la calle.",
-    "approach": "La vista de conjunto permite comparar el ritmo de los volúmenes. Al acercarse se distinguen los pasos peatonales entre las franjas de estacionamiento.",
-    "deliverables": "Estudié la repetición de las unidades y la relación entre jardines de acceso, estacionamientos y ventanales.",
-    "source": "Archivo personal de casas modelo. Serie de visualizaciones de fachadas agrupadas en SketchUp y Lumion. Título descriptivo.",
-    "gallery": [
-      {
-        "src": "assets/portfolio/casas-en-serie-1.webp",
-        "thumb": "assets/portfolio/casas-en-serie-1-small.webp",
-        "caption": "Accesos y jardines frontales."
-      },
-      {
-        "src": "assets/portfolio/casas-en-serie-2.webp",
-        "thumb": "assets/portfolio/casas-en-serie-2-small.webp",
-        "caption": "Secuencia de viviendas de dos niveles."
-      },
-      {
-        "src": "assets/portfolio/casas-en-serie-3.webp",
-        "thumb": "assets/portfolio/casas-en-serie-3-small.webp",
-        "caption": "Detalle del módulo y sus retranqueos."
-      }
-    ],
-    "num": "19",
-    "location": "Práctica independiente"
-  },
-  {
-    "id": "casa-jardin",
-    "title": "Casa jardín",
-    "category": "vivienda",
-    "type": "Vivienda compacta",
-    "status": "Estudio residencial",
-    "year": "Una planta",
-    "role": "Modelado y visualización arquitectónica",
-    "lead": "La casa detrás del jardín.",
-    "summary": "Un sendero de piezas rectangulares atraviesa el jardín hasta la puerta. El marco de la fachada reúne el acceso cubierto y la ventana de la sala.",
-    "approach": "Una vista oblicua permite leer la profundidad del marco. Desde la calle, las dos texturas del frente diferencian el área de estar del ingreso.",
-    "deliverables": "Trabajé la representación del volumen, el tratamiento del frente y la secuencia de acceso desde el jardín.",
-    "source": "Archivo Se viene tu casa. Planta de AutoCAD, modelo de SketchUp, escena de Lumion y perspectivas exteriores. Título descriptivo.",
-    "gallery": [
-      {
-        "src": "assets/portfolio/casa-jardin-1.webp",
-        "thumb": "assets/portfolio/casa-jardin-1-small.webp",
-        "caption": "Jardín de acceso y ventana de la sala."
-      },
-      {
-        "src": "assets/portfolio/casa-jardin-2.webp",
-        "thumb": "assets/portfolio/casa-jardin-2-small.webp",
-        "caption": "Profundidad del pórtico desde el jardín."
-      },
-      {
-        "src": "assets/portfolio/casa-jardin-3.webp",
-        "thumb": "assets/portfolio/casa-jardin-3-small.webp",
-        "caption": "Aproximación desde la calle."
-      }
-    ],
-    "num": "20",
+    "num": "17",
     "location": "Práctica independiente"
   },
   {
@@ -691,7 +617,507 @@ window.PORTFOLIO_PROJECTS = [
         "caption": "Estudio del lateral antes del encendido exterior."
       }
     ],
-    "num": "21",
+    "num": "18",
     "location": "Práctica independiente"
+  },
+  {
+    "id": "ciudadela-machala",
+    "title": "Ciudadela Machala",
+    "category": "paisaje",
+    "type": "Parque y equipamiento deportivo",
+    "role": "Colaboración con YES INNOVATION y la Arq. Ariana Astudillo",
+    "lead": "Del paseo a las canchas.",
+    "summary": "Un recorrido entre árboles conecta el edificio comunitario con las canchas y las áreas de juego.",
+    "approach": "Las curvas del paseo abren espacios de descanso y acercan las actividades deportivas al borde del barrio.",
+    "deliverables": "Paseo y áreas de estancia · Conjunto deportivo · Acceso al edificio · Sendero y vegetación",
+    "gallery": [
+      {
+        "src": "assets/portfolio/ciudadela-machala-1.webp",
+        "thumb": "assets/portfolio/ciudadela-machala-1-small.webp",
+        "caption": "Paseo y áreas de estancia"
+      },
+      {
+        "src": "assets/portfolio/ciudadela-machala-2.webp",
+        "thumb": "assets/portfolio/ciudadela-machala-2-small.webp",
+        "caption": "Conjunto deportivo"
+      },
+      {
+        "src": "assets/portfolio/ciudadela-machala-3.webp",
+        "thumb": "assets/portfolio/ciudadela-machala-3-small.webp",
+        "caption": "Acceso al edificio"
+      },
+      {
+        "src": "assets/portfolio/ciudadela-machala-4.webp",
+        "thumb": "assets/portfolio/ciudadela-machala-4-small.webp",
+        "caption": "Sendero y vegetación"
+      }
+    ],
+    "status": "Propuesta",
+    "year": "Archivo profesional",
+    "source": "Ciudadela Machala · Equipo de proyecto con YES INNOVATION y la Arq. Ariana Astudillo.",
+    "location": "Machala, Ecuador",
+    "num": "19"
+  },
+  {
+    "id": "puesta-de-sol",
+    "title": "Plaza Puesta de Sol",
+    "category": "obra",
+    "type": "Espacio público construido",
+    "role": "Participación en el proyecto municipal",
+    "lead": "La plaza después del atardecer.",
+    "summary": "La cubierta circular marca el centro de la plaza. De día, los escalones reúnen a los visitantes alrededor de la estructura.",
+    "approach": "Por la noche, el dibujo de las luces en el suelo hace visibles los recorridos y el agua se convierte en un lugar de juego.",
+    "deliverables": "Vista nocturna de la plaza · Encuentro bajo la cubierta · Juegos de agua · Fuentes iluminadas",
+    "gallery": [
+      {
+        "src": "assets/portfolio/puesta-de-sol-1.webp",
+        "thumb": "assets/portfolio/puesta-de-sol-1-small.webp",
+        "caption": "Vista nocturna de la plaza"
+      },
+      {
+        "src": "assets/portfolio/puesta-de-sol-2.webp",
+        "thumb": "assets/portfolio/puesta-de-sol-2-small.webp",
+        "caption": "Encuentro bajo la cubierta"
+      },
+      {
+        "src": "assets/portfolio/puesta-de-sol-3.webp",
+        "thumb": "assets/portfolio/puesta-de-sol-3-small.webp",
+        "caption": "Juegos de agua"
+      },
+      {
+        "src": "assets/portfolio/puesta-de-sol-4.webp",
+        "thumb": "assets/portfolio/puesta-de-sol-4-small.webp",
+        "caption": "Fuentes iluminadas"
+      }
+    ],
+    "status": "Obra construida",
+    "year": "Archivo profesional",
+    "source": "Registro fotográfico de Plaza Puesta de Sol · Archivo del proyecto.",
+    "location": "Machala, Ecuador",
+    "num": "20"
+  },
+  {
+    "id": "matilde-hidalgo",
+    "title": "Plaza Matilde Hidalgo de Procel",
+    "category": "paisaje",
+    "type": "Plaza conmemorativa",
+    "role": "Participación en la propuesta municipal",
+    "lead": "Una secuencia de planos de color.",
+    "summary": "Los elementos verticales forman un frente que cambia según el ángulo de llegada. Entre ellos se abren vistas hacia el centro de la plaza.",
+    "approach": "El jardín bajo acompaña la curva de la vía y deja libre la lectura del monumento.",
+    "deliverables": "Frente conmemorativo · Vista desde la vía · Relación con la ciudad · Detalle del conjunto",
+    "gallery": [
+      {
+        "src": "assets/portfolio/matilde-hidalgo-1.webp",
+        "thumb": "assets/portfolio/matilde-hidalgo-1-small.webp",
+        "caption": "Frente conmemorativo"
+      },
+      {
+        "src": "assets/portfolio/matilde-hidalgo-2.webp",
+        "thumb": "assets/portfolio/matilde-hidalgo-2-small.webp",
+        "caption": "Vista desde la vía"
+      },
+      {
+        "src": "assets/portfolio/matilde-hidalgo-3.webp",
+        "thumb": "assets/portfolio/matilde-hidalgo-3-small.webp",
+        "caption": "Relación con la ciudad"
+      },
+      {
+        "src": "assets/portfolio/matilde-hidalgo-4.webp",
+        "thumb": "assets/portfolio/matilde-hidalgo-4-small.webp",
+        "caption": "Detalle del conjunto"
+      }
+    ],
+    "status": "Propuesta",
+    "year": "Archivo profesional",
+    "source": "Archivo de proyecto de Darío Apolo · Plaza Matilde Hidalgo de Procel.",
+    "location": "Machala, Ecuador",
+    "num": "21"
+  },
+  {
+    "id": "parque-la-iberia",
+    "title": "Parque La Iberia",
+    "category": "paisaje",
+    "type": "Parque de barrio",
+    "role": "Elaboración de la memoria arquitectónica",
+    "lead": "Jugar a la sombra de los árboles.",
+    "summary": "Entre la escuela 23 de Abril y la iglesia comunal, el parque reúne una cancha sintética, juegos y espacios de ejercicio.",
+    "approach": "El pavimento de caucho distingue el área infantil. Los bancos alrededor de los árboles permiten acompañar el juego desde la sombra.",
+    "deliverables": "Monumento y paseo · Zona de descanso · Juegos infantiles · Recorrido interior",
+    "gallery": [
+      {
+        "src": "assets/portfolio/parque-la-iberia-1.webp",
+        "thumb": "assets/portfolio/parque-la-iberia-1-small.webp",
+        "caption": "Monumento y paseo"
+      },
+      {
+        "src": "assets/portfolio/parque-la-iberia-2.webp",
+        "thumb": "assets/portfolio/parque-la-iberia-2-small.webp",
+        "caption": "Zona de descanso"
+      },
+      {
+        "src": "assets/portfolio/parque-la-iberia-3.webp",
+        "thumb": "assets/portfolio/parque-la-iberia-3-small.webp",
+        "caption": "Juegos infantiles"
+      },
+      {
+        "src": "assets/portfolio/parque-la-iberia-4.webp",
+        "thumb": "assets/portfolio/parque-la-iberia-4-small.webp",
+        "caption": "Recorrido interior"
+      }
+    ],
+    "status": "Propuesta · 2.014,23 m²",
+    "year": "2024",
+    "source": "Memoria arquitectónica del parque La Iberia · Darío Apolo, 28 de octubre de 2024.",
+    "location": "Machala, Ecuador",
+    "num": "22"
+  },
+  {
+    "id": "abdala-bucaram",
+    "title": "Abdalá Bucaram",
+    "category": "urbanismo",
+    "type": "Regeneración urbana",
+    "role": "Participación en estudios de regeneración urbana",
+    "lead": "El ancho de la calle.",
+    "summary": "Las secciones comparan el espacio de los vehículos con el que queda para caminar y plantar árboles junto a las viviendas.",
+    "approach": "La implantación permite ubicar los distintos perfiles en el barrio y relacionar la calle con las áreas de recreación.",
+    "deliverables": "Perfil vial B–B · Perfil vial D–D · Trazado del sector",
+    "gallery": [
+      {
+        "src": "assets/portfolio/abdala-bucaram-1.webp",
+        "thumb": "assets/portfolio/abdala-bucaram-1-small.webp",
+        "caption": "Perfil vial B–B"
+      },
+      {
+        "src": "assets/portfolio/abdala-bucaram-2.webp",
+        "thumb": "assets/portfolio/abdala-bucaram-2-small.webp",
+        "caption": "Perfil vial D–D"
+      },
+      {
+        "src": "assets/portfolio/abdala-bucaram-3.webp",
+        "thumb": "assets/portfolio/abdala-bucaram-3-small.webp",
+        "caption": "Trazado del sector"
+      }
+    ],
+    "status": "Estudio vial",
+    "year": "Archivo profesional",
+    "source": "Expediente Abdalá Bucaram · Secciones e implantación del equipo de proyecto.",
+    "location": "Machala, Ecuador",
+    "num": "23"
+  },
+  {
+    "id": "palacio-municipal",
+    "title": "Palacio Municipal",
+    "category": "arquitectura",
+    "type": "Interiores institucionales",
+    "role": "Participación en la propuesta de interiores",
+    "lead": "Una pausa entre oficina y recepción.",
+    "summary": "Las áreas de atención y trabajo comparten una paleta clara. La madera separa los puestos y da continuidad al mobiliario de recepción.",
+    "approach": "La luz indirecta recorre el cielo raso y acompaña el paso entre la sala de espera y los despachos.",
+    "deliverables": "Oficina y sala de espera · Área de trabajo · Recepción · Circulación interior",
+    "gallery": [
+      {
+        "src": "assets/portfolio/palacio-municipal-1.webp",
+        "thumb": "assets/portfolio/palacio-municipal-1-small.webp",
+        "caption": "Oficina y sala de espera"
+      },
+      {
+        "src": "assets/portfolio/palacio-municipal-2.webp",
+        "thumb": "assets/portfolio/palacio-municipal-2-small.webp",
+        "caption": "Área de trabajo"
+      },
+      {
+        "src": "assets/portfolio/palacio-municipal-3.webp",
+        "thumb": "assets/portfolio/palacio-municipal-3-small.webp",
+        "caption": "Recepción"
+      },
+      {
+        "src": "assets/portfolio/palacio-municipal-4.webp",
+        "thumb": "assets/portfolio/palacio-municipal-4-small.webp",
+        "caption": "Circulación interior"
+      }
+    ],
+    "status": "Propuesta",
+    "year": "Archivo profesional",
+    "source": "Archivo de proyecto de Darío Apolo · Palacio Municipal.",
+    "location": "Machala, Ecuador",
+    "num": "24"
+  },
+  {
+    "id": "casa-matamoros",
+    "title": "Casa Matamoros",
+    "category": "vivienda",
+    "type": "Vivienda de dos niveles",
+    "role": "Dibujo arquitectónico",
+    "lead": "Un balcón entre dos volúmenes.",
+    "summary": "El acceso se retranquea bajo la planta alta. El balcón central abre una pausa entre los paños de la fachada.",
+    "approach": "La piedra y la madera distinguen la puerta de ingreso del espacio de estacionamiento.",
+    "deliverables": "Perspectiva de fachada",
+    "gallery": [
+      {
+        "src": "assets/portfolio/casa-matamoros-1.webp",
+        "thumb": "assets/portfolio/casa-matamoros-1-small.webp",
+        "caption": "Perspectiva de fachada"
+      }
+    ],
+    "status": "Proyecto residencial",
+    "year": "Archivo profesional",
+    "source": "Archivo residencial Matamoros · Dibujo arquitectónico de Darío Apolo. Imagen de referencia del proyecto.",
+    "location": "Práctica independiente",
+    "num": "25"
+  },
+  {
+    "id": "casa-sandra",
+    "title": "Casa Sandra",
+    "category": "vivienda",
+    "type": "Vivienda de una planta",
+    "role": "Diseño de vivienda",
+    "lead": "La entrada como umbral.",
+    "summary": "El pórtico de piedra oscura da profundidad al acceso. A un lado, la madera cierra el garaje y al otro se abre el ventanal de la sala.",
+    "approach": "La segunda vista estudia el mismo frente al atardecer y el efecto de la luz sobre los planos verticales.",
+    "deliverables": "Fachada de día · Iluminación del acceso",
+    "gallery": [
+      {
+        "src": "assets/portfolio/casa-sandra-1.webp",
+        "thumb": "assets/portfolio/casa-sandra-1-small.webp",
+        "caption": "Fachada de día"
+      },
+      {
+        "src": "assets/portfolio/casa-sandra-2.webp",
+        "thumb": "assets/portfolio/casa-sandra-2-small.webp",
+        "caption": "Iluminación del acceso"
+      }
+    ],
+    "status": "Proyecto residencial",
+    "year": "Archivo profesional",
+    "source": "Archivo de proyecto de Darío Apolo · Casa Sandra.",
+    "location": "Práctica independiente",
+    "num": "26"
+  },
+  {
+    "id": "casa-macas",
+    "title": "Casa Macas",
+    "category": "vivienda",
+    "type": "Documentación residencial",
+    "role": "Diseño de vivienda y documentación arquitectónica",
+    "lead": "Dos plantas y una escalera exterior.",
+    "summary": "La escalera junto a la fachada permite acceder a la planta alta desde el exterior. La cubierta de dos aguas reúne ambos niveles.",
+    "approach": "En las plantas, los dormitorios se disponen en los extremos. El espacio central distribuye el acceso a las habitaciones y los baños.",
+    "deliverables": "Elevación frontal · Planta baja · Planta alta",
+    "gallery": [
+      {
+        "src": "assets/portfolio/casa-macas-1.webp",
+        "thumb": "assets/portfolio/casa-macas-1-small.webp",
+        "caption": "Elevación frontal"
+      },
+      {
+        "src": "assets/portfolio/casa-macas-2.webp",
+        "thumb": "assets/portfolio/casa-macas-2-small.webp",
+        "caption": "Planta baja"
+      },
+      {
+        "src": "assets/portfolio/casa-macas-3.webp",
+        "thumb": "assets/portfolio/casa-macas-3-small.webp",
+        "caption": "Planta alta"
+      }
+    ],
+    "status": "Proyecto residencial",
+    "year": "Archivo profesional",
+    "source": "Residencia Macas · Detalles de las láminas de arquitectura y fachadas.",
+    "location": "Práctica independiente",
+    "num": "27"
+  },
+  {
+    "id": "miraflores",
+    "title": "Plaza Miraflores",
+    "category": "paisaje",
+    "type": "Espacio público",
+    "role": "Participación en la gestión del proyecto",
+    "lead": "Un mural al borde de la plaza.",
+    "summary": "La superficie pintada acompaña el recorrido hasta la fuente. Los árboles y los bancos forman pequeños espacios de descanso frente al agua.",
+    "approach": "El pavimento continuo permite cruzar el espacio de la fuente cuando los surtidores están apagados.",
+    "deliverables": "Paseo junto al mural · Implantación · Fuente a nivel de piso",
+    "gallery": [
+      {
+        "src": "assets/portfolio/miraflores-1.webp",
+        "thumb": "assets/portfolio/miraflores-1-small.webp",
+        "caption": "Paseo junto al mural"
+      },
+      {
+        "src": "assets/portfolio/miraflores-2.webp",
+        "thumb": "assets/portfolio/miraflores-2-small.webp",
+        "caption": "Implantación"
+      },
+      {
+        "src": "assets/portfolio/miraflores-3.webp",
+        "thumb": "assets/portfolio/miraflores-3-small.webp",
+        "caption": "Fuente a nivel de piso"
+      }
+    ],
+    "status": "Propuesta",
+    "year": "Archivo profesional",
+    "source": "Archivo de proyecto de Darío Apolo · Plaza Miraflores.",
+    "location": "Machala, Ecuador",
+    "num": "28"
+  },
+  {
+    "id": "la-roldos",
+    "title": "Parque La Roldós",
+    "category": "paisaje",
+    "type": "Espacio público",
+    "role": "Participación en el proyecto municipal",
+    "lead": "Descansar junto al juego.",
+    "summary": "El paseo enlaza los juegos con las áreas de ejercicio. Los árboles de flor amarilla señalan los puntos donde el camino se ensancha para recibir bancos.",
+    "approach": "El trazado curvo permite elegir entre atravesar el parque o caminar junto a las zonas de juego.",
+    "deliverables": "Bancos y sombra · Vista aérea · Recorrido de acceso",
+    "gallery": [
+      {
+        "src": "assets/portfolio/la-roldos-1.webp",
+        "thumb": "assets/portfolio/la-roldos-1-small.webp",
+        "caption": "Bancos y sombra"
+      },
+      {
+        "src": "assets/portfolio/la-roldos-2.webp",
+        "thumb": "assets/portfolio/la-roldos-2-small.webp",
+        "caption": "Vista aérea"
+      },
+      {
+        "src": "assets/portfolio/la-roldos-3.webp",
+        "thumb": "assets/portfolio/la-roldos-3-small.webp",
+        "caption": "Recorrido de acceso"
+      }
+    ],
+    "status": "Propuesta",
+    "year": "Archivo profesional",
+    "source": "Archivo de proyecto de Darío Apolo · Parque La Roldós.",
+    "location": "Machala, Ecuador",
+    "num": "29"
+  },
+  {
+    "id": "luz-de-america",
+    "title": "Parque Luz de América",
+    "category": "paisaje",
+    "type": "Espacio público",
+    "role": "Participación en el proyecto municipal",
+    "lead": "Un anillo verde para la cancha.",
+    "summary": "El campo deportivo ocupa el centro de la manzana. El paseo de su perímetro ofrece a los vecinos un recorrido protegido por las copas de los árboles.",
+    "approach": "Las franjas de vegetación separan el tránsito de la calle del recorrido peatonal.",
+    "deliverables": "Paseo arbolado · Cancha y perímetro · Borde de la cancha",
+    "gallery": [
+      {
+        "src": "assets/portfolio/luz-de-america-1.webp",
+        "thumb": "assets/portfolio/luz-de-america-1-small.webp",
+        "caption": "Paseo arbolado"
+      },
+      {
+        "src": "assets/portfolio/luz-de-america-2.webp",
+        "thumb": "assets/portfolio/luz-de-america-2-small.webp",
+        "caption": "Cancha y perímetro"
+      },
+      {
+        "src": "assets/portfolio/luz-de-america-3.webp",
+        "thumb": "assets/portfolio/luz-de-america-3-small.webp",
+        "caption": "Borde de la cancha"
+      }
+    ],
+    "status": "Propuesta",
+    "year": "Archivo profesional",
+    "source": "Archivo de proyecto de Darío Apolo · Parque Luz de América.",
+    "location": "Machala, Ecuador",
+    "num": "30"
+  },
+  {
+    "id": "los-vergeles",
+    "title": "Parque Los Vergeles",
+    "category": "paisaje",
+    "type": "Espacio público",
+    "role": "Participación en el proyecto municipal",
+    "lead": "El jardín junto a la acera.",
+    "summary": "El sendero atraviesa una franja de césped y arbolado. Desde la calle se reconocen los juegos y los lugares de descanso entre los árboles.",
+    "approach": "Desde el acceso se puede seguir el recorrido sin perder de vista los juegos.",
+    "deliverables": "Sendero y juegos · Borde urbano",
+    "gallery": [
+      {
+        "src": "assets/portfolio/los-vergeles-1.webp",
+        "thumb": "assets/portfolio/los-vergeles-1-small.webp",
+        "caption": "Sendero y juegos"
+      },
+      {
+        "src": "assets/portfolio/los-vergeles-2.webp",
+        "thumb": "assets/portfolio/los-vergeles-2-small.webp",
+        "caption": "Borde urbano"
+      }
+    ],
+    "status": "Propuesta",
+    "year": "Archivo profesional",
+    "source": "Archivo de proyecto de Darío Apolo · Parque Los Vergeles.",
+    "location": "Machala, Ecuador",
+    "num": "31"
+  },
+  {
+    "id": "teofilo-davila",
+    "title": "Parque Teófilo Dávila",
+    "category": "paisaje",
+    "type": "Espacio público",
+    "role": "Participación en el proyecto municipal",
+    "lead": "Una cancha entre viviendas.",
+    "summary": "La propuesta para la ciudadela de los empleados del Hospital Teófilo Dávila combina un campo deportivo con senderos y pequeños espacios de estancia en las esquinas.",
+    "approach": "Los cruces en las esquinas acercan el acceso a la cancha a las calles del barrio.",
+    "deliverables": "Esquina de acceso · Campo deportivo · Borde residencial",
+    "gallery": [
+      {
+        "src": "assets/portfolio/teofilo-davila-1.webp",
+        "thumb": "assets/portfolio/teofilo-davila-1-small.webp",
+        "caption": "Esquina de acceso"
+      },
+      {
+        "src": "assets/portfolio/teofilo-davila-2.webp",
+        "thumb": "assets/portfolio/teofilo-davila-2-small.webp",
+        "caption": "Campo deportivo"
+      },
+      {
+        "src": "assets/portfolio/teofilo-davila-3.webp",
+        "thumb": "assets/portfolio/teofilo-davila-3-small.webp",
+        "caption": "Borde residencial"
+      }
+    ],
+    "status": "Propuesta",
+    "year": "Archivo profesional",
+    "source": "Archivo de proyecto de Darío Apolo · Parque Teófilo Dávila.",
+    "location": "Machala, Ecuador",
+    "num": "32"
+  },
+  {
+    "id": "juan-palomino",
+    "title": "Parque Padre Juan Palomino",
+    "category": "paisaje",
+    "type": "Espacio público",
+    "role": "Archivo de visualización arquitectónica",
+    "lead": "Los caminos se encuentran en el agua.",
+    "summary": "Varios recorridos curvos conducen a la fuente circular. Las áreas de juego se sitúan en el borde, visibles desde las zonas de descanso.",
+    "approach": "El arbolado bordea los caminos que conducen desde el barrio Venezuela al centro del parque.",
+    "deliverables": "Encuentro junto a la fuente · Vista del conjunto · Juegos infantiles",
+    "gallery": [
+      {
+        "src": "assets/portfolio/juan-palomino-1.webp",
+        "thumb": "assets/portfolio/juan-palomino-1-small.webp",
+        "caption": "Encuentro junto a la fuente"
+      },
+      {
+        "src": "assets/portfolio/juan-palomino-2.webp",
+        "thumb": "assets/portfolio/juan-palomino-2-small.webp",
+        "caption": "Vista del conjunto"
+      },
+      {
+        "src": "assets/portfolio/juan-palomino-3.webp",
+        "thumb": "assets/portfolio/juan-palomino-3-small.webp",
+        "caption": "Juegos infantiles"
+      }
+    ],
+    "status": "Propuesta",
+    "year": "Archivo profesional",
+    "source": "Archivo de proyecto de Darío Apolo · Parque Juan Palomino.",
+    "location": "Machala, Ecuador",
+    "num": "33"
   }
 ];
