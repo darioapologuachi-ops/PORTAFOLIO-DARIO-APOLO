@@ -18,6 +18,7 @@
       const match = (activeFilter === 'all' || card.dataset.category === activeFilter) && normalize(card.dataset.search).includes(query);
       card.hidden = !match;
       if (match) visible++;
+      card.classList.toggle('wide', match && visible % 3 === 0);
     });
     document.getElementById('noResults').hidden = visible !== 0;
     text('resultCount', `${visible} ${visible === 1 ? 'proyecto' : 'proyectos'}`);
@@ -64,9 +65,10 @@
     imageIndex = 0;
     text('modalKicker', `${project.num} / Caso seleccionado`);
     text('modalType', project.type);
+    text('modalLocation', project.location || 'Machala, Ecuador');
     text('modalTitle', project.title);
     text('modalLead', project.lead);
-    text('modalStatus', `${project.status} · ${project.year}`);
+    text('modalStatus', project.status.replace(/ · [0-9]{4}$/, '') + ' · ' + project.year);
     text('modalRole', project.role);
     text('modalSummary', project.summary);
     text('modalApproach', project.approach);
